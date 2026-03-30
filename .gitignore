@@ -1,0 +1,19 @@
+# Root .gitignore
+node_modules/
+.env
+.env.local
+.env.*.local
+build/
+dist/
+artifacts/
+cache/
+.hardhat_node_modules/
+.DS_Store
+.vscode/
+.idea/
+*.log
+yarn-error.log
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/.vercel/

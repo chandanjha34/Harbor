@@ -1,0 +1,2 @@
+// Hardhat TypeScript support
+export {};
