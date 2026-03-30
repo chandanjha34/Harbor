@@ -21,14 +21,14 @@ export function ConfigStatus() {
               ⚠️ Configuration Incomplete
             </p>
             <div className="text-red-600/90 text-xs space-y-1">
-              <p>Missing environment variables in frontend/.env.local:</p>
+              <p>Missing required frontend environment variables:</p>
               <ul className="list-disc list-inside ml-1">
                 {config.missingAddresses.map((addr) => (
                   <li key={addr}>{addr}</li>
                 ))}
               </ul>
               <p className="mt-2 text-red-600">
-                Copy frontend/.env.example to frontend/.env.local and add deployed contract addresses.
+                For local development: set these in frontend/.env.local. For Vercel: set these in Project Settings -&gt; Environment Variables and redeploy.
               </p>
             </div>
           </div>
